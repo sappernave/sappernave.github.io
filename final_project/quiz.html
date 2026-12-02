@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="stylesheet.css" rel="stylesheet">
+    <title>Warrior Skills Quiz</title>
+</head>
+<body>
+    <header>
+        <h1>Warrior Skills Quiz</h1>
+        <a href="final.html">Return</a>
+    </header>
+    <main>
+        <section class="quiz-box">
+            <h2>Test Your Knowledge</h2>
+            <p>Answer the questions below based on Land Navigation, Marksmanship, and First Aid.</p>
+            <form id="quiz-form">             
+                <div class="question">
+                    <p><strong>1. Which way do you read grid coordinates?</strong></p>
+                    <label><input type="radio" name="q1" value="a"> Left, Down</label><br>
+                    <label><input type="radio" name="q1" value="b"> Up, Right</label><br>
+                    <label><input type="radio" name="q1" value="c"> Right, Up</label>
+                </div>                                
+                <div class="question">
+                    <p><strong>2. SPORTS means what?</strong></p>
+                    <label><input type="radio" name="q2" value="a"> Slap, Pull, Observe, Release, Tap, Squeeze</label><br>
+                    <label><input type="radio" name="q2" value="b"> Shake, Pull, Oversea, Relate, Treat, Shape</label><br>
+                    <label><input type="radio" name="q2" value="c"> Slap, Pull, Observe, Retain, Tease, Squeeze</label>
+                </div>
+                <div class="question">
+                    <p><strong>3. How many lines must be read before the bird takes off?</strong></p>
+                    <label><input type="radio" name="q3" value="a"> 3</label><br>
+                    <label><input type="radio" name="q3" value="b"> 9</label><br>
+                    <label><input type="radio" name="q3" value="c"> 5</label>
+                </div>
+                <br>
+                <button type="button" id="submit-btn">Submit Quiz</button>
+            </form>
+            <h3 id="results"></h3>
+        </section>
+    </main>
+    <footer>Evan Beebe 2026</footer>
+    <script src="quiz.js"></script>
+</body>
+</html>

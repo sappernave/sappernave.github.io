@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="stylesheet.css" rel="stylesheet">
+    <title>Land Navigation</title>
+</head>
+<body>
+    <header>
+        <h1>Land Navigation</h1>
+        <a href="final.html">Return</a>
+    </header>
+    <main id="start">
+        <aside>
+            <ol class="steps">
+                
+                <li><h2>Maps</h2></li>
+                <li><h2>Grid coordinates</h2></li>
+                <li><h2>Right and Up</h2></li>
+                
+            </ol>
+        </aside>
+        <section>
+            <h3>Maps</h3>
+            <p>In this section we will go over the basics of understanding land navigation maps, reading maps, and plotting points.</p>
+            <p>Military maps come in three common scales: 1:25,000, 1:50,000 and 1:100,000.</p>
+            <p>The scale of the topographic map can be found in two spots. One being upper left margin and the other spot being lower center margin.</p>
+            <p>The next area to point out is what is a topographic map? It is a view as if you were looking down over an area. In similar words a top down view.</p>
+            <p>The next part of the map to cover is the land features. Hidden Valley Salad Ranch Dressing! Hidden is a reference to Hill.</p> 
+            <p>A hill can be shown by concentric close contour lines that get smaller towards the center.</p>
+            <p>Valleys are shown in a U or V shape patterns with contour lines, with lines pointing towards higher ground.</p>
+            <p>Salad is in reference to saddle. A saddle is a low point between two areas of higher ground.</p>
+            <p>Ranch is in reference to ridge. A ridge is a slope that has V or U shape contour lines pointing away from higher ground.</p>
+            <p>Last is Dressing in reference to Depression. A depression is a low point in elevation with closed contour lines with tick marks pointing inwards.</p>
+            <p>You also have a map legend, this is located in the lower left of the map. This will tell you what each symbol is on the map like train tracks, rivers, manmade objects, and much more. </p>
+            <img class="topic" src="map.jpg" alt="Map">
+            
+        </section>
+        <section>
+            <h3>The Grid</h3>
+            <p>Grid coordinates will always be between 4 digit and 10 digit. Coordinates will always be even, 4,6,8,10.</p>
+            <p>Four digit gets you within 1,000 meters.</p>
+            <p>Six gets you within 100 meters.</p>
+            <p>Eight is within 10 meters.</p>
+            <p>Ten digits is within 1 meter.</p>
+            <p>Once you determine what digit grid you have, you then need to split the coordinates. Since there is always an even set of digits, it makes it easy. If you have a 10 digit grid like 3 4 5 6 7 8 9 0 1 2 I need to split them in half.
+                So the first five digits 3 4 5 6 7 |, second set is 8 9 0 1 2. </p>
+            <p>The first set reads your east and west longitude. While the second set reads north and south for latitude.</p>
+            <img class="topic" src="grid.png" alt="grid">
+        </section>
+        <section>
+            <h3>Right, Then Up</h3>
+            <p>So you now know about the map and you know about grid coordinates. Its time to put them together.</p>
+            <p>After splitting up your numbers 3 4 5 6 7 | 8 9 0 1 2 its time to plot.</p>
+            <p>The first two digits in each group are going to give you the starting grid box, 34 and 89. Find 34 at the top of the map with one finger and then find 89 on the side of the map with a different finger.</p>
+            <p>Using your fingers trace those grid lines until your fingers meet. This gives you the starting grid square. All of your other digits will come into play within this box.</p>
+            <p>Now using your protractor, making sure you are using the right scale, start in the lower left corner of that square(box).</p>
+            <p>In that corner place your protractor at zero (0.0) mark of that corner. The protractor numbers represents 100 meters. Slide the protractor to the right until your digits (5.67) hits the vertical line of that corner.</p>
+            <p>Now take your finger and go up until you hit 0.12.</p>
+            <p>The tip of your finger is where you place your point.</p>
+            <p>Now you can see why a 10 digit grid gets you within 1 meter of what your looking for.</p>
+            <img class="topic" src="pro.jpg" alt="pro">
+        </section>
+    </main>
+    <footer>Evan Beebe 2026</footer>
+</body>
+</html>
